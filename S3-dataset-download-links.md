@@ -15,3 +15,11 @@
 * [README.txt](https://s3.amazonaws.com/health-datasets/Elhadad-dataset/w3phi-2015/README.txt)
 * [JAMA article info](https://s3.amazonaws.com/health-datasets/Elhadad-dataset/w3phi-2015/jama/jama_article_info.csv)
 * [JAMA matched articles](https://s3.amazonaws.com/health-datasets/Elhadad-dataset/w3phi-2015/jama/jama_pmids.txt_matched_articles_filtered.csv)
+
+# Chronic Conditions PUFs
+## 2010
+* [Data dictionary (PDF)](https://s3.amazonaws.com/health-datasets/chronic-conditions-PUFs/2010_ChronicConditions_DataDictionary.pdf)
+* [Gen Doc (PDF)](https://s3.amazonaws.com/health-datasets/chronic-conditions-PUFs/2010_ChronicConditions_GenDoc.pdf)
+* [Chronic conditions PUF (CSV)](https://s3.amazonaws.com/health-datasets/chronic-conditions-PUFs/2010_Chronic_Conditions_PUF.csv)
+* [Chronic conditions PUF (XLS)](https://s3.amazonaws.com/health-datasets/chronic-conditions-PUFs/2010_Chronic_Conditions_PUF.xlsx)
+* [Chronic conditions PUF (SAS)](https://s3.amazonaws.com/health-datasets/chronic-conditions-PUFs/Chronic_Conditions_PUF_2010.sas)
